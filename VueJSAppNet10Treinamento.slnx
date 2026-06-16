@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="vuejsappnet10treinamento.client/vuejsappnet10treinamento.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="VueJSAppNet10Treinamento.Server/VueJSAppNet10Treinamento.Server.csproj" />
+</Solution>
